@@ -17,38 +17,35 @@ text, tspan {white-space: pre;}
 </style>
 <rect width="985px" height="530px" fill="#161b22" rx="15"/>
 <text x="15" y="30" fill="#c9d1d9" class="ascii">
-<tspan x="15" y="30">                                                </tspan>
-<tspan x="15" y="45">                          ....                  </tspan>
-<tspan x="15" y="60">                 .':ldkOOO00OOkxl:'             </tspan>
-<tspan x="15" y="75">               'l0XXNXNNNNNNNNNNNNX0o'          </tspan>
-<tspan x="15" y="90">            .:x0KXNNNWWWWWWWWWWWWNNNNXk:.       </tspan>
-<tspan x="15" y="105">          .cOKKXNNNWWWWWWWWWWWWWWWWWNNNXk.      </tspan>
-<tspan x="15" y="120">         .xKXXXNNNWWWWWWWWWWWWWWWWWWWNNXX0:     </tspan>
-<tspan x="15" y="135">         x0KXXNNNWWWWWWWWWWWWWWWWWWWWWNNXX0,    </tspan>
-<tspan x="15" y="150">        ,0XXNNNWWWWWWWWNNNNNNNWWWWWWWWNNXXKd    </tspan>
-<tspan x="15" y="165">        oXNNNWWWWWWNXNXXNNNNNNXKKXNNNNNNXXX:    </tspan>
-<tspan x="15" y="180">        :KXNNNWNXOdlcllllloc;'.';ldOKNNXXKd     </tspan>
-<tspan x="15" y="195">         xXXXXKKkc:,'.........'',;codOXXk'      </tspan>
-<tspan x="15" y="210">          lKxolocclodoc,...,codollloccOO.       </tspan>
-<tspan x="15" y="225">         .'0c;;;lldkc;;;...;;;lkocc;,,d:.       </tspan>
-<tspan x="15" y="240">         ',o;,''''.....'...'.........'l;.       </tspan>
-<tspan x="15" y="255">          ,;,'.........'...'.........';,        </tspan>
-<tspan x="15" y="270">          ';,'........'....'.........''.        </tspan>
-<tspan x="15" y="285">           '''........,,..',.........'.         </tspan>
-<tspan x="15" y="300">            .''.....................'.          </tspan>
-<tspan x="15" y="315">             .''....',;;,,,;,,'......           </tspan>
-<tspan x="15" y="330">              .'''.'''''''''''...'''            </tspan>
-<tspan x="15" y="345">               ,,,'''.........'',,;.            </tspan>
-<tspan x="15" y="360">              .';;;,'.........',::;.            </tspan>
-<tspan x="15" y="375">            .dl.,;::;,'......,:c:;'c;           </tspan>
-<tspan x="15" y="390">          'lXXc  .,;:::ccllllc:,.. oXx,.        </tspan>
-<tspan x="15" y="405">     .;okXNNNNx    .';;;;;;;,'.    ONNNXOo;.    </tspan>
-<tspan x="15" y="420">:ox0NWWWWWWWWWX.      ..'''..     ,NNNNWNNNN.   </tspan>
-<tspan x="15" y="435">WWWWWWWWWWWWWWNc     .,clcc:.     xNWWWWWWWN    </tspan>
-<tspan x="15" y="450">XNWMMMMMMMMMWWNk    .xOxoodOd'   .KNWWWWNNXO    </tspan>
-<tspan x="15" y="465">MOxxMMMMMWWNWWXX.  . .lkodkc     ,NNNNXNX0Nk    </tspan>
-<tspan x="15" y="480">MKNOMMWNWWNNNNKX,     .kdod      :XNXNKXN0Nk    </tspan>
-<tspan x="15" y="495">MMWMNWWXMMMNNWWWo     .kold.     lNN0NK0NNNx    </tspan>
+<tspan x="15" y="30">                                       </tspan>
+<tspan x="15" y="48">                     ....              </tspan>
+<tspan x="15" y="66">            .':ldkOOO00OOkxl:'         </tspan>
+<tspan x="15" y="84">          'l0XXNXNNNNNNNNNNNNX0o'      </tspan>
+<tspan x="15" y="102">       .:x0KXNNNWWWWWWWWWWWWNNNNXk:.   </tspan>
+<tspan x="15" y="120">     .cOKKXNNNWWWWWWWWWWWWWWWWWNNNXk.  </tspan>
+<tspan x="15" y="138">    .xKXXXNNNWWWWWWWWWWWWWWWWWWWNNXX0: </tspan>
+<tspan x="15" y="156">    x0KXXNNNWWWWWWWWWWWWWWWWWWWWWNNXX0,</tspan>
+<tspan x="15" y="174">   ,0XXNNNWWWWWWWWNNNNNNNWWWWWWWWNNXXKd</tspan>
+<tspan x="15" y="192">   oXNNNWWWWWWNXNXXNNNNNNXKKXNNNNNNXXX:</tspan>
+<tspan x="15" y="210">   :KXNNNWNXOdlcllllloc;'.';ldOKNNXXKd </tspan>
+<tspan x="15" y="228">    xXXXXKKkc:,'.........'',;codOXXk'  </tspan>
+<tspan x="15" y="246">     lKxolocclodoc,...,codollloccOO.   </tspan>
+<tspan x="15" y="264">    .'0c;;;lldkc;;;...;;;lkocc;,,d:.   </tspan>
+<tspan x="15" y="282">    ',o;,''''.....'...'.........'l;.   </tspan>
+<tspan x="15" y="300">     ,;,'.........'...'.........';,    </tspan>
+<tspan x="15" y="318">     ';,'........'....'.........''.    </tspan>
+<tspan x="15" y="336">      '''........,,..',.........'.     </tspan>
+<tspan x="15" y="354">       .''.....................'.      </tspan>
+<tspan x="15" y="372">        .''....',;;,,,;,,'......       </tspan>
+<tspan x="15" y="390">         .'''.'''''''''''...'''        </tspan>
+<tspan x="15" y="408">          ,,,'''.........'',,;.        </tspan>
+<tspan x="15" y="426">         .';;;,'.........',::;.        </tspan>
+<tspan x="15" y="444">       .dl.,;::;,'......,:c:;'c;       </tspan>
+<tspan x="15" y="462">     'lXXc  .,;:::ccllllc:,.. oXx,.    </tspan>
+<tspan x="15" y="480">.;okXNNNNx    .';;;;;;;,'.    ONNNXOo;.</tspan>
+<tspan x="15" y="498">0NWWWWWWWWWX.      ..'''..     ,NNNNWNN</tspan>
+<tspan x="15" y="516">WWWWWWWWWWWNc     .,clcc:.     xNWWWWWW</tspan>
+
 
 </text>
 <text x="390" y="30" fill="#c9d1d9">
